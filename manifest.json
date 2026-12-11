@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "风云山巅",
+  "version": "1.1.0",
+  "description": "标签栏与工具栏取自山巅云海，新标签页接续下方的山景、飞跃武者和牛车。",
+  "theme": {
+    "images": {
+      "theme_frame": "images/sky.png",
+      "theme_frame_inactive": "images/sky.png",
+      "theme_toolbar": "images/sky.png",
+      "theme_ntp_background": "images/landscape.png"
+    },
+    "colors": {
+      "frame": [201, 216, 241],
+      "frame_inactive": [212, 224, 242],
+      "toolbar": [220, 232, 248],
+      "tab_text": [22, 36, 64],
+      "tab_background_text": [22, 36, 64],
+      "tab_background_text_inactive": [22, 36, 64],
+      "toolbar_button_icon": [30, 48, 75],
+      "bookmark_text": [22, 36, 64],
+      "omnibox_background": [242, 246, 253],
+      "omnibox_text": [22, 36, 64],
+      "ntp_background": [218, 228, 244],
+      "ntp_text": [26, 40, 66]
+    },
+    "properties": {
+      "ntp_background_alignment": "top left",
+      "ntp_background_repeat": "no-repeat"
+    }
+  }
+}
